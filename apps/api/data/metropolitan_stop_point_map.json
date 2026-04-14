@@ -1,0 +1,156 @@
+{
+  "line_id": "metropolitan",
+  "source_endpoint": "/Line/metropolitan/StopPoints",
+  "stations": {
+    "940GZZLUALD": {
+      "display_name": "Aldgate",
+      "tfl_stop_point_id": "940GZZLUALD",
+      "station_naptan": "940GZZLUALD",
+      "hub_naptan_code": null,
+      "source_common_name": "Aldgate Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUALD"],
+      "validated_for_arrivals": true
+    },
+    "HUBLST": {
+      "display_name": "Liverpool Street",
+      "tfl_stop_point_id": "940GZZLULVT",
+      "station_naptan": "940GZZLULVT",
+      "hub_naptan_code": "HUBLST",
+      "source_common_name": "Liverpool Street Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLULVT", "HUBLST"],
+      "validated_for_arrivals": true
+    },
+    "HUBZMG": {
+      "display_name": "Moorgate",
+      "tfl_stop_point_id": "940GZZLUMGT",
+      "station_naptan": "940GZZLUMGT",
+      "hub_naptan_code": "HUBZMG",
+      "source_common_name": "Moorgate Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUMGT", "HUBZMG"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUBBN": {
+      "display_name": "Barbican",
+      "tfl_stop_point_id": "940GZZLUBBN",
+      "station_naptan": "940GZZLUBBN",
+      "hub_naptan_code": null,
+      "source_common_name": "Barbican Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUBBN"],
+      "validated_for_arrivals": true
+    },
+    "HUBZFD": {
+      "display_name": "Farringdon",
+      "tfl_stop_point_id": "940GZZLUFCN",
+      "station_naptan": "940GZZLUFCN",
+      "hub_naptan_code": "HUBZFD",
+      "source_common_name": "Farringdon Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUFCN", "HUBZFD"],
+      "validated_for_arrivals": true
+    },
+    "HUBKGX": {
+      "display_name": "King's Cross St Pancras",
+      "tfl_stop_point_id": "940GZZLUKSX",
+      "station_naptan": "940GZZLUKSX",
+      "hub_naptan_code": "HUBKGX",
+      "source_common_name": "King's Cross St. Pancras Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUKSX", "HUBKGX"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUESQ": {
+      "display_name": "Euston Square",
+      "tfl_stop_point_id": "940GZZLUESQ",
+      "station_naptan": "940GZZLUESQ",
+      "hub_naptan_code": null,
+      "source_common_name": "Euston Square Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUESQ"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUGPS": {
+      "display_name": "Great Portland Street",
+      "tfl_stop_point_id": "940GZZLUGPS",
+      "station_naptan": "940GZZLUGPS",
+      "hub_naptan_code": null,
+      "source_common_name": "Great Portland Street Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUGPS"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUBST": {
+      "display_name": "Baker Street",
+      "tfl_stop_point_id": "940GZZLUBST",
+      "station_naptan": "940GZZLUBST",
+      "hub_naptan_code": null,
+      "source_common_name": "Baker Street Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUBST"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUFYR": {
+      "display_name": "Finchley Road",
+      "tfl_stop_point_id": "940GZZLUFYR",
+      "station_naptan": "940GZZLUFYR",
+      "hub_naptan_code": null,
+      "source_common_name": "Finchley Road Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUFYR"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUWYP": {
+      "display_name": "Wembley Park",
+      "tfl_stop_point_id": "940GZZLUWYP",
+      "station_naptan": "940GZZLUWYP",
+      "hub_naptan_code": null,
+      "source_common_name": "Wembley Park Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUWYP"],
+      "validated_for_arrivals": true
+    },
+    "HUBHOH": {
+      "display_name": "Harrow-on-the-Hill",
+      "tfl_stop_point_id": "940GZZLUHOH",
+      "station_naptan": "940GZZLUHOH",
+      "hub_naptan_code": "HUBHOH",
+      "source_common_name": "Harrow-on-the-Hill Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUHOH", "HUBHOH"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUUXB": {
+      "display_name": "Uxbridge",
+      "tfl_stop_point_id": "940GZZLUUXB",
+      "station_naptan": "940GZZLUUXB",
+      "hub_naptan_code": null,
+      "source_common_name": "Uxbridge Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUUXB"],
+      "validated_for_arrivals": true
+    },
+    "HUBAMR": {
+      "display_name": "Amersham",
+      "tfl_stop_point_id": "940GZZLUAMS",
+      "station_naptan": "940GZZLUAMS",
+      "hub_naptan_code": "HUBAMR",
+      "source_common_name": "Amersham Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUAMS", "HUBAMR"],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUCSM": {
+      "display_name": "Chesham",
+      "tfl_stop_point_id": "940GZZLUCSM",
+      "station_naptan": "940GZZLUCSM",
+      "hub_naptan_code": null,
+      "source_common_name": "Chesham Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": ["940GZZLUCSM"],
+      "validated_for_arrivals": true
+    }
+  }
+}
