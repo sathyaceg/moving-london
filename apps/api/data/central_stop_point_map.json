@@ -1,0 +1,604 @@
+{
+  "line_id": "central",
+  "source_endpoint": "/Line/central/StopPoints",
+  "stations": {
+    "940GZZLUBKE": {
+      "display_name": "Barkingside",
+      "tfl_stop_point_id": "940GZZLUBKE",
+      "station_naptan": "940GZZLUBKE",
+      "hub_naptan_code": null,
+      "source_common_name": "Barkingside Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUBKE"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUBKH": {
+      "display_name": "Buckhurst Hill",
+      "tfl_stop_point_id": "940GZZLUBKH",
+      "station_naptan": "940GZZLUBKH",
+      "hub_naptan_code": null,
+      "source_common_name": "Buckhurst Hill Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUBKH"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUBLG": {
+      "display_name": "Bethnal Green",
+      "tfl_stop_point_id": "940GZZLUBLG",
+      "station_naptan": "940GZZLUBLG",
+      "hub_naptan_code": null,
+      "source_common_name": "Bethnal Green Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUBLG"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUBND": {
+      "display_name": "Bond Street",
+      "tfl_stop_point_id": "940GZZLUBND",
+      "station_naptan": "940GZZLUBND",
+      "hub_naptan_code": "HUBBDS",
+      "source_common_name": "Bond Street Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUBND",
+        "HUBBDS"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUBNK": {
+      "display_name": "Bank",
+      "tfl_stop_point_id": "940GZZLUBNK",
+      "station_naptan": "940GZZLUBNK",
+      "hub_naptan_code": "HUBBAN",
+      "source_common_name": "Bank Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUBNK",
+        "HUBBAN"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUCHL": {
+      "display_name": "Chancery Lane",
+      "tfl_stop_point_id": "940GZZLUCHL",
+      "station_naptan": "940GZZLUCHL",
+      "hub_naptan_code": null,
+      "source_common_name": "Chancery Lane Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUCHL"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUCWL": {
+      "display_name": "Chigwell",
+      "tfl_stop_point_id": "940GZZLUCWL",
+      "station_naptan": "940GZZLUCWL",
+      "hub_naptan_code": null,
+      "source_common_name": "Chigwell Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUCWL"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUDBN": {
+      "display_name": "Debden",
+      "tfl_stop_point_id": "940GZZLUDBN",
+      "station_naptan": "940GZZLUDBN",
+      "hub_naptan_code": null,
+      "source_common_name": "Debden Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUDBN"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUEAN": {
+      "display_name": "East Acton",
+      "tfl_stop_point_id": "940GZZLUEAN",
+      "station_naptan": "940GZZLUEAN",
+      "hub_naptan_code": null,
+      "source_common_name": "East Acton Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUEAN"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUEBY": {
+      "display_name": "Ealing Broadway",
+      "tfl_stop_point_id": "940GZZLUEBY",
+      "station_naptan": "940GZZLUEBY",
+      "hub_naptan_code": "HUBEAL",
+      "source_common_name": "Ealing Broadway Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUEBY",
+        "HUBEAL"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUEPG": {
+      "display_name": "Epping",
+      "tfl_stop_point_id": "940GZZLUEPG",
+      "station_naptan": "940GZZLUEPG",
+      "hub_naptan_code": null,
+      "source_common_name": "Epping Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUEPG"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUFLP": {
+      "display_name": "Fairlop",
+      "tfl_stop_point_id": "940GZZLUFLP",
+      "station_naptan": "940GZZLUFLP",
+      "hub_naptan_code": null,
+      "source_common_name": "Fairlop Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUFLP"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUGFD": {
+      "display_name": "Greenford",
+      "tfl_stop_point_id": "940GZZLUGFD",
+      "station_naptan": "940GZZLUGFD",
+      "hub_naptan_code": "HUBGFD",
+      "source_common_name": "Greenford Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUGFD",
+        "HUBGFD"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUGGH": {
+      "display_name": "Grange Hill",
+      "tfl_stop_point_id": "940GZZLUGGH",
+      "station_naptan": "940GZZLUGGH",
+      "hub_naptan_code": null,
+      "source_common_name": "Grange Hill Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUGGH"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUGTH": {
+      "display_name": "Gants Hill",
+      "tfl_stop_point_id": "940GZZLUGTH",
+      "station_naptan": "940GZZLUGTH",
+      "hub_naptan_code": null,
+      "source_common_name": "Gants Hill Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUGTH"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUHBN": {
+      "display_name": "Holborn",
+      "tfl_stop_point_id": "940GZZLUHBN",
+      "station_naptan": "940GZZLUHBN",
+      "hub_naptan_code": null,
+      "source_common_name": "Holborn Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUHBN"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUHGR": {
+      "display_name": "Hanger Lane",
+      "tfl_stop_point_id": "940GZZLUHGR",
+      "station_naptan": "940GZZLUHGR",
+      "hub_naptan_code": null,
+      "source_common_name": "Hanger Lane Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUHGR"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUHLT": {
+      "display_name": "Hainault",
+      "tfl_stop_point_id": "940GZZLUHLT",
+      "station_naptan": "940GZZLUHLT",
+      "hub_naptan_code": null,
+      "source_common_name": "Hainault Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUHLT"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUHPK": {
+      "display_name": "Holland Park",
+      "tfl_stop_point_id": "940GZZLUHPK",
+      "station_naptan": "940GZZLUHPK",
+      "hub_naptan_code": null,
+      "source_common_name": "Holland Park Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUHPK"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLULGN": {
+      "display_name": "Loughton",
+      "tfl_stop_point_id": "940GZZLULGN",
+      "station_naptan": "940GZZLULGN",
+      "hub_naptan_code": null,
+      "source_common_name": "Loughton Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLULGN"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLULGT": {
+      "display_name": "Lancaster Gate",
+      "tfl_stop_point_id": "940GZZLULGT",
+      "station_naptan": "940GZZLULGT",
+      "hub_naptan_code": null,
+      "source_common_name": "Lancaster Gate Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLULGT"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLULVT": {
+      "display_name": "Liverpool Street",
+      "tfl_stop_point_id": "940GZZLULVT",
+      "station_naptan": "940GZZLULVT",
+      "hub_naptan_code": "HUBLST",
+      "source_common_name": "Liverpool Street Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLULVT",
+        "HUBLST"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLULYN": {
+      "display_name": "Leyton",
+      "tfl_stop_point_id": "940GZZLULYN",
+      "station_naptan": "940GZZLULYN",
+      "hub_naptan_code": null,
+      "source_common_name": "Leyton Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLULYN"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLULYS": {
+      "display_name": "Leytonstone",
+      "tfl_stop_point_id": "940GZZLULYS",
+      "station_naptan": "940GZZLULYS",
+      "hub_naptan_code": null,
+      "source_common_name": "Leytonstone Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLULYS"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUMBA": {
+      "display_name": "Marble Arch",
+      "tfl_stop_point_id": "940GZZLUMBA",
+      "station_naptan": "940GZZLUMBA",
+      "hub_naptan_code": null,
+      "source_common_name": "Marble Arch Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUMBA"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUMED": {
+      "display_name": "Mile End",
+      "tfl_stop_point_id": "940GZZLUMED",
+      "station_naptan": "940GZZLUMED",
+      "hub_naptan_code": null,
+      "source_common_name": "Mile End Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUMED"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUNAN": {
+      "display_name": "North Acton",
+      "tfl_stop_point_id": "940GZZLUNAN",
+      "station_naptan": "940GZZLUNAN",
+      "hub_naptan_code": null,
+      "source_common_name": "North Acton Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUNAN"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUNBP": {
+      "display_name": "Newbury Park",
+      "tfl_stop_point_id": "940GZZLUNBP",
+      "station_naptan": "940GZZLUNBP",
+      "hub_naptan_code": null,
+      "source_common_name": "Newbury Park Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUNBP"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUNHG": {
+      "display_name": "Notting Hill Gate",
+      "tfl_stop_point_id": "940GZZLUNHG",
+      "station_naptan": "940GZZLUNHG",
+      "hub_naptan_code": null,
+      "source_common_name": "Notting Hill Gate Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUNHG"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUNHT": {
+      "display_name": "Northolt",
+      "tfl_stop_point_id": "940GZZLUNHT",
+      "station_naptan": "940GZZLUNHT",
+      "hub_naptan_code": null,
+      "source_common_name": "Northolt Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUNHT"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUOXC": {
+      "display_name": "Oxford Circus",
+      "tfl_stop_point_id": "940GZZLUOXC",
+      "station_naptan": "940GZZLUOXC",
+      "hub_naptan_code": null,
+      "source_common_name": "Oxford Circus Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUOXC"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUPVL": {
+      "display_name": "Perivale",
+      "tfl_stop_point_id": "940GZZLUPVL",
+      "station_naptan": "940GZZLUPVL",
+      "hub_naptan_code": null,
+      "source_common_name": "Perivale Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUPVL"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUQWY": {
+      "display_name": "Queensway",
+      "tfl_stop_point_id": "940GZZLUQWY",
+      "station_naptan": "940GZZLUQWY",
+      "hub_naptan_code": null,
+      "source_common_name": "Queensway Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUQWY"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLURBG": {
+      "display_name": "Redbridge",
+      "tfl_stop_point_id": "940GZZLURBG",
+      "station_naptan": "940GZZLURBG",
+      "hub_naptan_code": null,
+      "source_common_name": "Redbridge Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLURBG"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLURSG": {
+      "display_name": "Ruislip Gardens",
+      "tfl_stop_point_id": "940GZZLURSG",
+      "station_naptan": "940GZZLURSG",
+      "hub_naptan_code": null,
+      "source_common_name": "Ruislip Gardens Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLURSG"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLURVY": {
+      "display_name": "Roding Valley",
+      "tfl_stop_point_id": "940GZZLURVY",
+      "station_naptan": "940GZZLURVY",
+      "hub_naptan_code": null,
+      "source_common_name": "Roding Valley Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLURVY"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUSBC": {
+      "display_name": "Shepherd's Bush (Central)",
+      "tfl_stop_point_id": "940GZZLUSBC",
+      "station_naptan": "940GZZLUSBC",
+      "hub_naptan_code": "HUBSPB",
+      "source_common_name": "Shepherd's Bush (Central) Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUSBC",
+        "HUBSPB"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUSNB": {
+      "display_name": "Snaresbrook",
+      "tfl_stop_point_id": "940GZZLUSNB",
+      "station_naptan": "940GZZLUSNB",
+      "hub_naptan_code": null,
+      "source_common_name": "Snaresbrook Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUSNB"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUSPU": {
+      "display_name": "St. Paul's",
+      "tfl_stop_point_id": "940GZZLUSPU",
+      "station_naptan": "940GZZLUSPU",
+      "hub_naptan_code": null,
+      "source_common_name": "St. Paul's Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUSPU"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUSRP": {
+      "display_name": "South Ruislip",
+      "tfl_stop_point_id": "940GZZLUSRP",
+      "station_naptan": "940GZZLUSRP",
+      "hub_naptan_code": "HUBSRU",
+      "source_common_name": "South Ruislip Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUSRP",
+        "HUBSRU"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUSTD": {
+      "display_name": "Stratford",
+      "tfl_stop_point_id": "940GZZLUSTD",
+      "station_naptan": "940GZZLUSTD",
+      "hub_naptan_code": "HUBSRA",
+      "source_common_name": "Stratford Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUSTD",
+        "HUBSRA"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUSWF": {
+      "display_name": "South Woodford",
+      "tfl_stop_point_id": "940GZZLUSWF",
+      "station_naptan": "940GZZLUSWF",
+      "hub_naptan_code": null,
+      "source_common_name": "South Woodford Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUSWF"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUTCR": {
+      "display_name": "Tottenham Court Road",
+      "tfl_stop_point_id": "940GZZLUTCR",
+      "station_naptan": "940GZZLUTCR",
+      "hub_naptan_code": "HUBTCR",
+      "source_common_name": "Tottenham Court Road Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUTCR",
+        "HUBTCR"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUTHB": {
+      "display_name": "Theydon Bois",
+      "tfl_stop_point_id": "940GZZLUTHB",
+      "station_naptan": "940GZZLUTHB",
+      "hub_naptan_code": null,
+      "source_common_name": "Theydon Bois Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUTHB"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUWCY": {
+      "display_name": "White City",
+      "tfl_stop_point_id": "940GZZLUWCY",
+      "station_naptan": "940GZZLUWCY",
+      "hub_naptan_code": null,
+      "source_common_name": "White City Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUWCY"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUWOF": {
+      "display_name": "Woodford",
+      "tfl_stop_point_id": "940GZZLUWOF",
+      "station_naptan": "940GZZLUWOF",
+      "hub_naptan_code": null,
+      "source_common_name": "Woodford Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUWOF"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUWRP": {
+      "display_name": "West Ruislip",
+      "tfl_stop_point_id": "940GZZLUWRP",
+      "station_naptan": "940GZZLUWRP",
+      "hub_naptan_code": "HUBWRU",
+      "source_common_name": "West Ruislip Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUWRP",
+        "HUBWRU"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUWSD": {
+      "display_name": "Wanstead",
+      "tfl_stop_point_id": "940GZZLUWSD",
+      "station_naptan": "940GZZLUWSD",
+      "hub_naptan_code": null,
+      "source_common_name": "Wanstead Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUWSD"
+      ],
+      "validated_for_arrivals": true
+    },
+    "940GZZLUWTA": {
+      "display_name": "West Acton",
+      "tfl_stop_point_id": "940GZZLUWTA",
+      "station_naptan": "940GZZLUWTA",
+      "hub_naptan_code": null,
+      "source_common_name": "West Acton Underground Station",
+      "stop_type": "NaptanMetroStation",
+      "candidate_stop_point_ids": [
+        "940GZZLUWTA"
+      ],
+      "validated_for_arrivals": true
+    }
+  }
+}

@@ -108,3 +108,19 @@ class StationArrivalsDebugOut(BaseModel):
     live_prediction_count: int
     returned_mode: str
     returned_train_count: int
+    accepted_predictions: list["StationArrivalPredictionDebug"]
+    rejected_predictions: list["StationArrivalPredictionDebug"]
+
+
+class StationArrivalPredictionDebug(BaseModel):
+    vehicle_id: str | None
+    time_to_station: int | None
+    current_location: str
+    next_station_id: str | None
+    segment_start_id: str | None
+    segment_start_name: str | None
+    segment_end_id: str | None
+    segment_end_name: str | None
+    graph_distance: int | None
+    rejection_reason: str | None
+    used_fallback_segment: bool

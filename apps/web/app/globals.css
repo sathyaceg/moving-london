@@ -199,6 +199,246 @@ h3 {
   border: 1px solid var(--panel-border);
 }
 
+.mercator-shell {
+  display: grid;
+  gap: 20px;
+}
+
+.mercator-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(300px, 0.8fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.mercator-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-end;
+}
+
+.mercator-summary {
+  max-width: 420px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.mercator-summary code {
+  font-family: "SFMono-Regular", "Menlo", monospace;
+}
+
+.mercator-card {
+  position: relative;
+  min-height: 72vh;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 210, 111, 0.12), transparent 28%),
+    linear-gradient(180deg, rgba(230, 225, 213, 0.22), rgba(190, 182, 166, 0.24));
+}
+
+.mercator-map {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #e7e0d2 0%, #d7cfbf 100%);
+  min-height: 72vh;
+}
+
+.mercator-map .maplibregl-map,
+.mercator-map .maplibregl-canvas-container,
+.mercator-map canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.mercator-overlay {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  display: grid;
+  gap: 6px;
+  max-width: 380px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(8, 20, 28, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text);
+  z-index: 2;
+}
+
+.mercator-overlay span {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.mercator-error {
+  color: #ffd7a1;
+  font-family: "SFMono-Regular", "Menlo", monospace;
+  font-size: 0.85rem;
+}
+
+.mercator-panel {
+  padding: 20px;
+  border-radius: 24px;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(16px);
+}
+
+.mercator-panel__summary {
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 14px 0 18px;
+}
+
+.mercator-panel__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+}
+
+.mercator-arrivals {
+  margin-top: 18px;
+  display: grid;
+  gap: 10px;
+}
+
+.mercator-arrival-card {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(255, 210, 111, 0.07);
+  border: 1px solid rgba(255, 210, 111, 0.16);
+}
+
+.mercator-arrival-card span,
+.mercator-arrival-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.hero-follow-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 210, 111, 0.5);
+  background: rgba(255, 210, 111, 0.12);
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hero-follow-btn:hover {
+  background: rgba(255, 210, 111, 0.2);
+}
+
+.hero-follow-btn--secondary {
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero-follow-btn--secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.hero-reason-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.hero-reason-badge--closer,
+.hero-reason-badge--moving {
+  border-color: rgba(0, 200, 117, 0.55);
+  background: rgba(0, 200, 117, 0.16);
+}
+
+.hero-reason-badge--held,
+.hero-reason-badge--continuity {
+  border-color: rgba(255, 210, 111, 0.55);
+  background: rgba(255, 210, 111, 0.16);
+}
+
+.hero-reason-badge--missing,
+.hero-reason-badge--scanning {
+  border-color: rgba(255, 90, 196, 0.55);
+  background: rgba(255, 90, 196, 0.16);
+}
+
+.hero-reason-badge--station_changed {
+  border-color: rgba(87, 155, 252, 0.55);
+  background: rgba(87, 155, 252, 0.16);
+}
+
+.hero-train-dom-icon {
+  width: 64px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: rgba(255, 210, 111, 0.28);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+}
+
+.hero-train-dom-icon__cab {
+  width: 12px;
+  height: 16px;
+  border-radius: 5px 2px 2px 5px;
+  background: #2d86de;
+  border: 2px solid rgba(22, 48, 79, 0.95);
+}
+
+.hero-train-dom-icon__body {
+  position: relative;
+  width: 40px;
+  height: 20px;
+  border-radius: 6px;
+  background: #f7f2e8;
+  border: 2px solid rgba(22, 48, 79, 0.95);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding-top: 2px;
+}
+
+.hero-train-dom-icon__roof {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  border-radius: 4px 4px 2px 2px;
+  background: #d4473b;
+}
+
+.hero-train-dom-icon__window {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: #8cc8ff;
+}
+
 .station-selector {
   margin-top: 18px;
   display: grid;
@@ -348,9 +588,14 @@ h3 {
   }
 
   .map-stage__header,
-  .map-card__footer {
+  .map-card__footer,
+  .mercator-header {
     flex-direction: column;
     align-items: start;
+  }
+
+  .mercator-layout {
+    grid-template-columns: 1fr;
   }
 }
 
