@@ -16,22 +16,27 @@ async function getJson<T>(path: string): Promise<T> {
   return response.json() as Promise<T>;
 }
 
-export function getLine(): Promise<Line> {
-  return getJson<Line>("/lines/metropolitan");
+export function getLine(lineId = "metropolitan"): Promise<Line> {
+  return getJson<Line>(`/lines/${lineId}`);
 }
 
-export function getStations(): Promise<Station[]> {
-  return getJson<Station[]>("/lines/metropolitan/stations");
+export function getStations(lineId = "metropolitan"): Promise<Station[]> {
+  return getJson<Station[]>(`/lines/${lineId}/stations`);
 }
 
-export function getMovement(): Promise<Movement> {
-  return getJson<Movement>("/lines/metropolitan/movement");
+export function getMovement(lineId = "metropolitan"): Promise<Movement> {
+  return getJson<Movement>(`/lines/${lineId}/movement`);
 }
 
 export function getStation(stationId: string): Promise<StationDetail> {
   return getJson<StationDetail>(`/stations/${stationId}`);
 }
 
-export function getStationArrivals(stationId: string): Promise<StationArrivals> {
-  return getJson<StationArrivals>(`/stations/${stationId}/arrivals`);
+export function getStationArrivals(
+  stationId: string,
+  lineId = "metropolitan"
+): Promise<StationArrivals> {
+  return getJson<StationArrivals>(
+    `/stations/${stationId}/arrivals?line_id=${encodeURIComponent(lineId)}`
+  );
 }

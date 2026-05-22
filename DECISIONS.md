@@ -161,8 +161,14 @@ runtime behavior, or major product assumptions change.
 - Only one station is focused at a time.
 - This reduces visual ambiguity and matches the product intent better than a
   sparse always-on global train layer.
-- Focused-station trains are now constrained to **segments directly adjacent to
-  the selected station** only.
+- Focused-station trains are now chosen as the **closest usable live trains**
+  on the station graph, rather than requiring every visible train to sit on a
+  segment that directly touches the selected station.
+- The backend ranks candidate live trains by graph distance from the focused
+  station and then by `timeToStation`, with a visible cap of `3`.
+- Reason:
+  strict adjacency removed too many valid live trains at dense or branching
+  stations such as Wembley Park and Great Portland Street.
 - Station-focused train counts in the UI now use the same rendered train set as
   the map markers and arrivals panel, so the visible count and displayed count
   stay aligned.
@@ -171,6 +177,10 @@ runtime behavior, or major product assumptions change.
 - If live TfL arrivals are missing for a selected station, the backend now
   returns a deterministic station-local simulated fallback instead of showing no
   movement.
+- The station-arrivals debug endpoint now exposes accepted and rejected live
+  predictions, including rejection reasons such as `outside_station_window`,
+  `duplicate_vehicle_id`, `unknown_next_station`, `unresolved_segment`, and
+  `beyond_visible_limit`.
 
 ## Caching and Performance
 

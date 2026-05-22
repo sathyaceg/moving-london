@@ -1,4 +1,5 @@
 import "./globals.css";
+import "maplibre-gl/dist/maplibre-gl.css";
 
 import type { Metadata } from "next";
 import { ReactNode } from "react";
@@ -15,4 +16,3 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     </html>
   );
 }
-
